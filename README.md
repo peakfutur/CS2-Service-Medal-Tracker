@@ -31,7 +31,7 @@
 **Yes, 100% VAC-safe.** This app does not read game memory, inject DLLs, or modify game files. It strictly relies on Valve's official **Game State Integration (GSI)** (`gamestate_integration_*.cfg`), the exact same API used by tournament HUDs and RGB peripherals.
 
 ### 🚀 Quick Start
-1. Download the latest **`Tracker_Medaille_v1.0.zip`** from the [Releases](https://github.com) page.
+1. Download the latest **`Tracker_Medaille_v1.0.zip`** from the [Releases](https://github.com/peakfutur/CS2-Service-Medal-Tracker/releases) page.
 2. Extract the folder anywhere on your PC.
 3. Run **`tracker_medaille_2027.exe`** (it automatically installs the GSI config file into your CS2 `cfg` folder).
 4. Launch CS2 and play!
@@ -39,7 +39,7 @@
 ### ☕ Support the Project
 If this tool helps you grind your Service Medal, consider supporting its development:
 
-[![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com)
+[![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com/peakfutur)
 
 
 ---
@@ -64,7 +64,7 @@ If this tool helps you grind your Service Medal, consider supporting its develop
 **100 % sûr et autorisé par Valve.** Le logiciel ne lit pas la mémoire du jeu et n'injecte aucun fichier. Il utilise uniquement le **Game State Integration (GSI)** officiel de CS2.
 
 ### 🚀 Installation rapide
-1. Téléchargez **`Tracker_Medaille_v1.0.zip`** dans l'onglet [Releases](https://github.com).
+1. Téléchargez **`Tracker_Medaille_v1.0.zip`** dans l'onglet [Releases](https://github.com/peakfutur/CS2-Service-Medal-Tracker/releases).
 2. Extrayez l'archive dans le dossier de votre choix.
 3. Lancez **`tracker_medaille_2027.exe`** (le fichier de configuration GSI est installé automatiquement dans votre dossier CS2).
 4. Lancez CS2 et jouez !
@@ -72,4 +72,4 @@ If this tool helps you grind your Service Medal, consider supporting its develop
 ### ☕ Soutenir le projet
 Si cet outil vous aide à débloquer votre Médaille de Service, vous pouvez soutenir son développement ici :
 
-[![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com)
+[![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com/peakfutur)
