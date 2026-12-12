@@ -62,5 +62,5 @@ If this tool helps you grind your Service Medal, consider supporting its develop
 Si cet outil vous aide à débloquer votre Médaille de Service, vous pouvez soutenir son développement ici :
 
 <a href="https://buymeacoffee.com/peakfutur" target="_blank">
-  <img src="https://buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 45px !important;width: 162px !important;">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 45px ;width: 162px ;">
 </a>
