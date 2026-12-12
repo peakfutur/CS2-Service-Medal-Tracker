@@ -2,10 +2,10 @@
 100% portable &amp; VAC-safe CS2 Service Medal, live XP &amp; weekly bonus tracker using Valve's official GSI.
 # 🏅 CS2 Service Medal Tracker (v1.0)
 
-[![Version](https://shields.io)](https://github.com)
-[![Game](https://shields.io)](#)
-[![VAC Safe](https://shields.io)](#)
-[![Language](https://shields.io)](#)
+• ![Version](https://shields.io)
+• ![Game](https://shields.io)
+• ![VAC Safe](https://shields.io)
+• ![Language](https://shields.io)
 
 > 🇬🇧 **[English Version](#-english-version)** | 🇫🇷 **[Version Française](#-version-française)**
 
@@ -40,6 +40,7 @@
 If this tool helps you grind your Service Medal, consider supporting its development:
 
 [![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com)
+
 
 ---
 
