@@ -1,5 +1,5 @@
 # CS2-Service-Medal-Tracker
-100% portable &amp; VAC-safe CS2 Service Medal, live XP &amp; weekly bonus tracker using Valve's official GSI.
+100% &amp; VAC-safe CS2 Service Medal, live XP &amp; weekly bonus tracker using Valve's official GSI.
 # 🏅 CS2 Service Medal Tracker (v1.0)
 
 
@@ -20,7 +20,7 @@
 * **100% Portable & Zero Installation:** Runs from a single `.exe` file and saves your progress locally in the same folder.
 * **Bilingual Interface:** Instant toggle between **English (EN)** and **French (FR)**.
 
-##Is it safe? (VAC Status)
+## Is it safe? (VAC Status)
 **Yes, 100% VAC-safe.** This app does not read game memory, inject DLLs, or modify game files. It strictly relies on Valve's official **Game State Integration (GSI)** (`gamestate_integration_*.cfg`), the exact same API used by tournament HUDs and RGB peripherals.
 
 ## Quick Start
@@ -41,7 +41,7 @@ If this tool helps you grind your Service Medal, consider supporting its develop
 
 ## 🇫🇷 Version Française
 
-**CS2 Service Medal Tracker** est un outil léger et 100 % portable pour **Counter-Strike 2**. Grâce au **Game State Integration (GSI)** officiel de Valve, il calcule automatiquement vos gains d'XP en direct, votre multiplicateur de bonus hebdomadaire et votre progression exacte vers la prochaine **Médaille de Service** (Rang 40).
+**CS2 Service Medal Tracker** est un outil léger pour **Counter-Strike 2**. Grâce au **Game State Integration (GSI)** officiel de Valve, il calcule automatiquement vos gains d'XP en direct, votre multiplicateur de bonus hebdomadaire et votre progression exacte vers la prochaine **Médaille de Service** (Rang 40).
 
 ## Fonctionnalités principales (v1.0)
 * **Calcul automatique de l'XP et du Bonus hebdomadaire :** Suit votre cumul d'XP de la semaine et applique les multiplicateurs officiels de CS2 en direct (reset synchronisé automatiquement sur l'heure de votre PC) :
