@@ -16,7 +16,7 @@
 * **Automatic Live XP & Bonus Calculation:** Tracks your weekly XP pool and applies CS2's exact multipliers in real time (synced automatically to your PC's local timezone for Valve's Wednesday 01:00 UTC reset):
 * **Game Modes Supported:** Competitive, Premier, Wingman, Casual, Deathmatch.
 * **Service Medal Roadmap:** Visual progress bar toward Rank 40 and color tier tracking (Grey, Green, Blue, Purple, Pink, Red).
-* ** Zero Installation:** Runs from a single `.exe` file and saves your progress locally in the same folder.
+* **Zero Installation:** Runs from a single `.exe` file and saves your progress locally in the same folder.
 * **Bilingual Interface:** Instant toggle between **English (EN)** and **French (FR)**.
 
 ## Is it safe? (VAC Status)
@@ -46,7 +46,7 @@ If this tool helps you grind your Service Medal, consider supporting its develop
 * **Calcul automatique de l'XP et du Bonus hebdomadaire :** Suit votre cumul d'XP de la semaine et applique les multiplicateurs officiels de CS2 en direct (reset synchronisé automatiquement sur l'heure de votre PC) :
 * **Les modes de jeu pris en charge :** Compétitif, Premier, Wingman, Occasionnel, Match à mort.
 * **Suivi de Médaille de Service :** Barre de progression vers le Rang 40 et estimation des paliers de couleur.
-* ** Un seul fichier `.exe` autonome qui sauvegarde vos données directement dans son dossier.
+* **Un seul fichier `.exe` autonome qui sauvegarde vos données directement dans son dossier.
 * **Interface Bilingue :** Bascule instantanée entre **Français (FR)** et **Anglais (EN)**.
 
 ## Sécurité & Statut VAC
