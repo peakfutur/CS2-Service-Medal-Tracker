@@ -1,5 +1,5 @@
 # CS2-Service-Medal-Tracker
-100% &amp; VAC-safe CS2 Service Medal, live XP &amp; weekly bonus tracker using Valve's official GSI.
+100% VAC-safe CS2 Service Medal, live XP &amp; weekly bonus tracker using Valve's official GSI.
 # 🏅 CS2 Service Medal Tracker (v1.0)
 
 
@@ -10,14 +10,13 @@
 
 ## 🇬🇧 English Version
 
-**CS2 Service Medal Tracker** is a lightweight, 100% portable desktop tracker and HUD for **Counter-Strike 2**. It uses Valve's official **Game State Integration (GSI)** to automatically calculate your live XP gains, weekly XP bonus multipliers, and exact progress toward your next **Service Medal** (Rank 40).
+**CS2 Service Medal Tracker** is a lightweight, desktop tracker and HUD for **Counter-Strike 2**. It uses Valve's official **Game State Integration (GSI)** to automatically calculate your live XP gains, weekly XP bonus multipliers, and exact progress toward your next **Service Medal** (Rank 40).
 
 ## Key Features (v1.0)
 * **Automatic Live XP & Bonus Calculation:** Tracks your weekly XP pool and applies CS2's exact multipliers in real time (synced automatically to your PC's local timezone for Valve's Wednesday 01:00 UTC reset):
-* **All Game Modes Supported:** Competitive, Premier, Wingman, Casual, Deathmatch, and Arms Race.
-* **Smart Pause Mode:** Freeze tracking anytime during private 1v1/2v2 matches with friends so non-XP rounds are never counted.
-* **Service Medal Roadmap:** Visual progress bar toward Rank 40 (`196,000 XP`) and color tier tracking (Grey, Green, Blue, Purple, Pink, Red).
-* **100% Portable & Zero Installation:** Runs from a single `.exe` file and saves your progress locally in the same folder.
+* **Game Modes Supported:** Competitive, Premier, Wingman, Casual, Deathmatch.
+* **Service Medal Roadmap:** Visual progress bar toward Rank 40 and color tier tracking (Grey, Green, Blue, Purple, Pink, Red).
+* ** Zero Installation:** Runs from a single `.exe` file and saves your progress locally in the same folder.
 * **Bilingual Interface:** Instant toggle between **English (EN)** and **French (FR)**.
 
 ## Is it safe? (VAC Status)
@@ -45,10 +44,9 @@ If this tool helps you grind your Service Medal, consider supporting its develop
 
 ## Fonctionnalités principales (v1.0)
 * **Calcul automatique de l'XP et du Bonus hebdomadaire :** Suit votre cumul d'XP de la semaine et applique les multiplicateurs officiels de CS2 en direct (reset synchronisé automatiquement sur l'heure de votre PC) :
-* **Tous les modes de jeu pris en charge :** Compétitif, Premier, Wingman, Occasionnel, Match à mort et Course à l'armement.
-* **Mode Pause intelligent :** Mettez le suivi en pause pendant vos 1v1 ou 2v2 privés entre amis sans enregistrer de fausses victoires.
-* **Suivi de Médaille de Service :** Barre de progression vers le Rang 40 (`196 000 XP`) et estimation des paliers de couleur.
-* **100 % Portable :** Un seul fichier `.exe` autonome qui sauvegarde vos données directement dans son dossier.
+* **Les modes de jeu pris en charge :** Compétitif, Premier, Wingman, Occasionnel, Match à mort.
+* **Suivi de Médaille de Service :** Barre de progression vers le Rang 40 et estimation des paliers de couleur.
+* ** Un seul fichier `.exe` autonome qui sauvegarde vos données directement dans son dossier.
 * **Interface Bilingue :** Bascule instantanée entre **Français (FR)** et **Anglais (EN)**.
 
 ## Sécurité & Statut VAC
